@@ -10,6 +10,9 @@
 # This is a local cache for the Unity project. It stores Unity's internal, game-ready representations of source assets (e.g., converted textures, models, etc.), cached data, and project-specific settings.
 /Library/
 
+# The C# compiler uses to store intermediate and cache build files.
+/obj/
+
 # This stores stuff that is specific to an individual developer's Unity Editor for this specific project.
 /UserSettings/
 
